@@ -1,0 +1,70 @@
+BANGLADESH RMG COMPETITIVENESS HUB
+GITHUB PAGES + GOOGLE SITES DEPLOYMENT STEPS
+
+A. GITHUB PAGES
+
+1. Sign in to https://github.com/ (or create an account).
+2. Open https://github.com/new
+3. Repository name: bd-rmg-competitiveness-hub
+4. Description: Public interactive dashboards for Bangladesh RMG wage shock, competitive KPIs and industry recovery.
+5. Select Public.
+6. Do NOT add a README, .gitignore or licence at repository creation. This package already includes a README.
+7. Click Create repository.
+8. Extract BD_RMG_GitHub_Pages_Repo_Ready.zip on your computer.
+9. Open the extracted folder. Select all files inside it, including index.html, the three dashboard HTML files, the three PNG files, README.md and .nojekyll. Do not upload the parent folder as a nested folder.
+10. On the empty GitHub repository, choose Add file > Upload files.
+11. Drag the selected files into the upload area.
+12. Commit message: Initial publication - Bangladesh RMG Competitiveness Hub.
+13. Choose Commit directly to the main branch, then click Commit changes.
+14. Open repository Settings > Pages.
+15. Under Build and deployment, set Source = Deploy from a branch.
+16. Set Branch = main and Folder = /(root), then click Save.
+17. Open the Actions tab and wait for the Pages build and deployment workflow to finish successfully.
+18. The site address will be:
+    https://YOUR-GITHUB-USERNAME.github.io/bd-rmg-competitiveness-hub/
+19. Replace YOUR-GITHUB-USERNAME with the GitHub account name. Test the homepage and all three dashboard URLs below.
+
+B. DIRECT DASHBOARD URLS
+
+Wage Shock:
+https://YOUR-GITHUB-USERNAME.github.io/bd-rmg-competitiveness-hub/01_RMG_Wage_Shock_Interactive.html
+
+Competitive KPI:
+https://YOUR-GITHUB-USERNAME.github.io/bd-rmg-competitiveness-hub/02_RMG_Competitive_KPI_Interactive.html
+
+Root Causes & Recovery:
+https://YOUR-GITHUB-USERNAME.github.io/bd-rmg-competitiveness-hub/03_BD_RMG_Root_Causes_Recovery_Interactive.html
+
+C. GOOGLE SITES
+
+1. Open https://sites.google.com/new and create a blank site.
+2. Site title: Bangladesh RMG Competitiveness Hub.
+3. Suggested navigation pages:
+   - Home
+   - 01 Wage Shock 2023 vs 2026
+   - 02 Competitive KPI Benchmark
+   - 03 Root Causes & Recovery
+   - Downloads & Methodology
+4. On each dashboard page, use Pages > + > Full page embed.
+5. Paste the matching direct HTTPS dashboard URL from Section B. Repeat for all three dashboards.
+6. On the Home page, present the three-part narrative: Understand the Shock > Understand the Gap > Execute the Recovery.
+7. On Downloads & Methodology, add links to the three PNG URLs. Do not publish the master Excel workbook or internal reconciliation files.
+8. Preview desktop and mobile. Test all selectors, chart interactions, scrolling and PNG links.
+9. Click Publish and choose a web address for the Google Site.
+10. Open Share > Published site and set it to Public / Anyone on the web. If your Google Workspace administrator blocks public publishing, ask the administrator to allow it or use an eligible personal Google account.
+11. Test the published Google Sites URL in a signed-out/incognito browser.
+
+D. ACCEPTANCE TESTS
+
+[ ] GitHub Pages homepage opens over HTTPS.
+[ ] All three dashboard URLs open directly.
+[ ] All three dashboards display correctly as Google Sites full-page embeds.
+[ ] Selectors and controls update displayed content/charts.
+[ ] All 8K PNG download links work.
+[ ] Mobile layout is readable and scrollable.
+[ ] Published Google Site is accessible without signing in.
+[ ] No source Excel workbook or confidential factory data is public.
+
+PUBLICATION WARNING
+
+GitHub Pages is a public website. Everything uploaded to the published repository and website can be read or downloaded by anyone. Never upload source workbooks, master reconciliation data, payroll details, worker information, buyer-confidential information, passwords or API keys.
